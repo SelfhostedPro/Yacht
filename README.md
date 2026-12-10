@@ -44,6 +44,10 @@ Check out the getting started guide if this is the first time you've used Yacht:
 
 [`<img src="https://www.linode.com/wp-content/uploads/2021/01/Linode-Logo-Black.svg" width="200" >`](https://www.linode.com/marketplace/apps/selfhostedpro/yacht/)
 
+**NodeRings also offers Yacht on VPS plans from independent providers**
+
+[![Deploy on NodeRings](https://noderings.com/badges/deploy-on-noderings.svg)](https://noderings.com/deploy/yacht)
+
 ## Features So Far:
 
 * Vuetify UI Framework
